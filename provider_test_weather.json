@@ -1,0 +1,17 @@
+[
+  {
+    "location" : "Athens",
+    "temperature" : "27",
+    "date" : "21/6/2026"
+  },
+  {
+    "location" : "Thessaloniki",
+    "temperature" : "25",
+    "date" : "21/6/2026"
+  },
+  {
+    "location" : "Heraklion",
+    "temperature" : "28",
+    "date" : "21/6/2026"
+  }
+]
